@@ -6219,6 +6219,11 @@
   "status": "notice",
   "url": "https://www.arkansaspublicnotices.com/Details.aspx?ID=302717"
  },
+ "notice:www.arkansaspublicnotices.com:92067c04c9dc9e98": {
+  "first_seen": "2026-12-16",
+  "status": "notice",
+  "url": "https://www.arkansaspublicnotices.com/Details.aspx?ID=313541"
+ },
  "notice:www.arkansaspublicnotices.com:955dab6078a913a4": {
   "first_seen": "2026-10-14",
   "status": "notice",
@@ -6353,6 +6358,16 @@
   "first_seen": "2026-11-25",
   "status": "notice",
   "url": "https://www.mopublicnotices.com/Details.aspx?ID=1310163"
+ },
+ "notice:www.mopublicnotices.com:7477ba5fffdb8065": {
+  "first_seen": "2026-12-16",
+  "status": "notice",
+  "url": "https://www.mopublicnotices.com/Details.aspx?ID=1318823"
+ },
+ "notice:www.mopublicnotices.com:7f0ed3d7a4101769": {
+  "first_seen": "2026-12-16",
+  "status": "notice",
+  "url": "https://www.mopublicnotices.com/Details.aspx?ID=1319315"
  },
  "notice:www.mopublicnotices.com:988bd4369d5cf4c7": {
   "first_seen": "2026-11-18",
